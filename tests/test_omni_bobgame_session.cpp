@@ -1,6 +1,6 @@
 // test_omni_bobgame_session.cpp
 // Unit tests for OmniBobGameSession.h (engine.io handshake + lobby session).
-// Build:  g++ -std=c++17 -I../omnicore/include -o test_omni_bobgame_session test_omni_bobgame_session.cpp
+// Build:  g++ -std=c++17 -Iinclude -o build/test_omni_bobgame_session test_omni_bobgame_session.cpp
 // Run:    ./test_omni_bobgame_session
 
 #include "OmniBobGameSession.h"

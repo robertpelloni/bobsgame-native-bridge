@@ -1,6 +1,6 @@
 // test_omni_bobgame_protocol.cpp
 // Unit tests for OmniBobGameProtocol.h (BQt native bridge packet codec).
-// Build:  g++ -std=c++17 -I../omnicore/include -o test_omni_bobgame_protocol test_omni_bobgame_protocol.cpp
+// Build:  g++ -std=c++17 -Iinclude -o build/test_omni_bobgame_protocol test_omni_bobgame_protocol.cpp
 // Run:    ./test_omni_bobgame_protocol
 
 #include "OmniBobGameProtocol.h"

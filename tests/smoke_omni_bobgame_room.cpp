@@ -14,9 +14,9 @@
 // the RFC 6455 handshake/framing directly. .NET ClientWebSocket and curl both
 // complete the same handshake fine, so the endpoint is healthy.
 //
-// Windows-only. Build (w64devkit):
-//   g++.exe -std=c++17 -Wall -Wextra -I <omnicore/include> -o smoke_room.exe
-//       smoke_omni_bobgame_room.cpp -lws2_32 -lsecur32
+// Windows-only. Build (w64devkit), from repo root:
+//   g++.exe -std=c++17 -Wall -Wextra -Iinclude -o build/smoke_room.exe
+//       tests/smoke_omni_bobgame_room.cpp -lws2_32 -lsecur32
 //
 // Flow (one-shot guards on every send):
 //   A: setName BqtHost  -> createRoom "BqtNativeSmoke"

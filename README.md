@@ -24,15 +24,22 @@ at split: BQt main @ `5c6e0cca`.
   WebSocket transport the client rides on (the one Qt dependency in
   the bridge; the protocol and session layers are Qt-free).
 - `tests/test_omni_bobgame_protocol.cpp`,
-  `tests/test_omni_bobgame_session.cpp` — unit tests (see the build
-  line in each file's header comment).
+  `tests/test_omni_bobgame_session.cpp` — unit tests (self-contained
+  C++17; `./build.ps1` or the build line in each file's header comment).
 - `tests/smoke_omni_bobgame_room.cpp` — live room smoke test
   (Windows/SChannel; connects to `wss://ws.bobsgame.com`).
+- `build.ps1` — compiles the two unit tests and the smoke binary into
+  `build/` (g++/w64devkit; no Qt required for these three).
 
 ## Status
 
 Alpha, extracted 2026-12-16 byte-identical from BQt (no genericity
 edits were needed — the app-shaped parts *are* the product here).
 Build verification on this extraction is reported in the split
-record, not assumed: the protocol/session tests are self-contained
-C++17; the client and smoke test need a Qt + Windows environment.
+record, not assumed. The protocol/session tests are self-contained
+C++17; the live-room smoke test is Windows/SChannel and needs no Qt
+(only `OmniWebSocket` / `OmniBobGameClient` — the Qt transport —
+need Qt).
+
+Local verification 2026-12-16 (this checkout, g++ 15.2.0 / w64devkit):
+protocol 34/34, session 55/55 — matches the extraction claim.
