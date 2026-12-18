@@ -1,0 +1,19 @@
+# Build outputs (build.ps1 writes here)
+build/
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Editor / OS noise
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini

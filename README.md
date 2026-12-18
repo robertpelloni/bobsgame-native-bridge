@@ -31,6 +31,15 @@ at split: BQt main @ `5c6e0cca`.
 - `build.ps1` — compiles the two unit tests and the smoke binary into
   `build/` (g++/w64devkit; no Qt required for these three).
 
+## Docs
+
+- [VISION.md](VISION.md) — purpose and invariants.
+- [TODO.md](TODO.md) — open/next tasks.
+- [ROADMAP.md](ROADMAP.md) — tiered milestones.
+- [DEPLOY.md](DEPLOY.md) — how this library ships (it is not a service).
+- [CHANGELOG.md](CHANGELOG.md) / [VERSION.md](VERSION.md) — release record
+  and the single version string.
+
 ## Status
 
 Alpha, extracted 2026-12-16 byte-identical from BQt (no genericity
