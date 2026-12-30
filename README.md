@@ -1,5 +1,8 @@
 # bobsgame-native-bridge
 
+## Status — Dec 29, 2026
+
+**PAUSED — paused by declaration.** This project's fleet tab is one of the eight paused by declaration (Dec 2026). The extraction recorded below is complete and verified (Dec 16, 2026); the project is not under active development. Paused is a declared state, not abandonment.
 Native C++ client bridge for bob's game online rooms: an Engine.IO v4 /
 Socket.IO v5 packet codec, a session layer (handshake + lobby
 commands), and a client over WebSocket, with a live-room smoke test.
@@ -39,16 +42,3 @@ at split: BQt main @ `5c6e0cca`.
 - [DEPLOY.md](DEPLOY.md) — how this library ships (it is not a service).
 - [CHANGELOG.md](CHANGELOG.md) / [VERSION.md](VERSION.md) — release record
   and the single version string.
-
-## Status
-
-Alpha, extracted 2026-12-16 byte-identical from BQt (no genericity
-edits were needed — the app-shaped parts *are* the product here).
-Build verification on this extraction is reported in the split
-record, not assumed. The protocol/session tests are self-contained
-C++17; the live-room smoke test is Windows/SChannel and needs no Qt
-(only `OmniWebSocket` / `OmniBobGameClient` — the Qt transport —
-need Qt).
-
-Local verification 2026-12-16 (this checkout, g++ 15.2.0 / w64devkit):
-protocol 34/34, session 55/55 — matches the extraction claim.
